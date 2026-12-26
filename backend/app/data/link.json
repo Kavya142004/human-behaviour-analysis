@@ -1,0 +1,77 @@
+{
+ "rates": [
+  {
+   "rate": 50,
+   "bytes": 2,
+   "mb_per_hour": 2.16,
+   "accuracy": 0.947
+  },
+  {
+   "rate": 25,
+   "bytes": 2,
+   "mb_per_hour": 1.08,
+   "accuracy": 0.9521
+  },
+  {
+   "rate": 25,
+   "bytes": 1,
+   "mb_per_hour": 0.54,
+   "accuracy": 0.9527
+  },
+  {
+   "rate": 12.5,
+   "bytes": 1,
+   "mb_per_hour": 0.27,
+   "accuracy": 0.935
+  },
+  {
+   "rate": 6.25,
+   "bytes": 1,
+   "mb_per_hour": 0.14,
+   "accuracy": 0.7735
+  },
+  {
+   "rate": 3.125,
+   "bytes": 1,
+   "mb_per_hour": 0.07,
+   "accuracy": 0.6446
+  }
+ ],
+ "links": [
+  {
+   "loss": 0,
+   "tunnel": 0,
+   "arrived": 1.0,
+   "sent_once": 1.0,
+   "extra_data": 0.0
+  },
+  {
+   "loss": 0.1,
+   "tunnel": 0,
+   "arrived": 1.0,
+   "sent_once": 0.8967,
+   "extra_data": 0.2556
+  },
+  {
+   "loss": 0.3,
+   "tunnel": 0,
+   "arrived": 1.0,
+   "sent_once": 0.7,
+   "extra_data": 0.9222
+  },
+  {
+   "loss": 0.5,
+   "tunnel": 0,
+   "arrived": 0.9989,
+   "sent_once": 0.5022,
+   "extra_data": 2.8022
+  },
+  {
+   "loss": 0.1,
+   "tunnel": 300,
+   "arrived": 1.0,
+   "sent_once": 0.74,
+   "extra_data": 0.1811
+  }
+ ]
+}

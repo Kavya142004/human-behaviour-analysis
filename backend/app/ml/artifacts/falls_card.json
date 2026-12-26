@@ -1,0 +1,75 @@
+{
+ "limit": 0.9,
+ "weights": 31777,
+ "people": 24,
+ "network": {
+  "falls": 288,
+  "found": 0.9792,
+  "found_by_kind": {
+   "forward": 1.0,
+   "on the knees": 0.986,
+   "backward from a chair": 0.958,
+   "to the side": 0.972
+  },
+  "actions": [
+   {
+    "action": "sitting down on a chair",
+    "times": 54,
+    "alarms": 6
+   },
+   {
+    "action": "getting into or out of a car",
+    "times": 108,
+    "alarms": 8
+   },
+   {
+    "action": "stairs",
+    "times": 108,
+    "alarms": 0
+   },
+   {
+    "action": "running or jumping for 30 seconds",
+    "times": 54,
+    "alarms": 0
+   }
+  ],
+  "normal_hours": 7.8,
+  "alarms_in_normal_hours": 1,
+  "made_stops": 0.003
+ },
+ "simple_rule": {
+  "falls": 288,
+  "found": 0.9722,
+  "found_by_kind": {
+   "forward": 1.0,
+   "on the knees": 1.0,
+   "backward from a chair": 0.889,
+   "to the side": 1.0
+  },
+  "actions": [
+   {
+    "action": "sitting down on a chair",
+    "times": 54,
+    "alarms": 6
+   },
+   {
+    "action": "getting into or out of a car",
+    "times": 108,
+    "alarms": 30
+   },
+   {
+    "action": "stairs",
+    "times": 108,
+    "alarms": 0
+   },
+   {
+    "action": "running or jumping for 30 seconds",
+    "times": 54,
+    "alarms": 0
+   }
+  ],
+  "normal_hours": 7.8,
+  "alarms_in_normal_hours": 3,
+  "made_stops": 0.0603
+ }
+}
